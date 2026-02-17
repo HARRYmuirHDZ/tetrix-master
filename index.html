@@ -27,7 +27,7 @@
     </div>
 
     <div class="board-wrap">
-      <canvas id="board"></canvas>
+      <canvas id="board" tabindex="0"></canvas>
 
       <!-- toast arcade -->
       <div id="toast" class="toast hidden"></div>
@@ -57,6 +57,7 @@
         <div class="row">
           <button id="btnAudio">Audio: ON</button>
           <button id="btnTheme">Theme: T</button>
+          <button id="btnSettings">⚙ Settings</button>
         </div>
 
         <div class="hotkeys">
@@ -70,6 +71,28 @@
     </div>
   </div>
 
-  <script src="game.js"></script>
+  <!-- SETTINGS MODAL -->
+  <div id="settingsModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="Settings">
+      <h3 class="modal-title">Sonido</h3>
+
+      <label class="modal-row">
+        <span>Volumen</span>
+        <input id="volumeSlider" type="range" min="0" max="1" step="0.01" value="0.6">
+      </label>
+
+      <label class="modal-row">
+        <input id="muteToggle" type="checkbox">
+        <span>Mute</span>
+      </label>
+
+      <div class="modal-actions">
+        <button id="btnCloseSettings">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+
+<script type="module" src="js/game.js"></script>
 </body>
 </html>

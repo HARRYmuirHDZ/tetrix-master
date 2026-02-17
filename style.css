@@ -198,3 +198,54 @@ select, button{
   line-height:1.6;
 }
 .hotkeys b{ color: var(--accent); }
+/* ===== SETTINGS MODAL ===== */
+.modal{
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,.60);
+  z-index: 9999;
+}
+.modal.hidden{ display:none; }
+
+.modal-card{
+  width: min(420px, 92vw);
+  padding: 16px;
+  border-radius: 14px;
+  background: rgba(12,18,32,.95);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  box-shadow: 0 0 34px var(--shadow), 0 18px 50px rgba(0,0,0,.55);
+}
+
+.modal-title{
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: var(--accent);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.modal-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin: 12px 0;
+  font-size: 12px;
+}
+
+.modal-row input[type="range"]{
+  width: 220px;
+}
+
+.modal-actions{
+  display:flex;
+  justify-content:flex-end;
+  margin-top: 14px;
+}
+
+.controls .row button{
+  width: 33.33%;
+}
