@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tetris Pro+</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="theme-neon">
+  <div class="game-container">
+    <div class="left-panel">
+      <h2>HOLD</h2>
+      <canvas id="hold" width="120" height="120"></canvas>
+
+      <h2>SCORE</h2>
+      <div id="score">0</div>
+
+      <h2>HIGH</h2>
+      <div id="highScore">0</div>
+
+      <h2>LEVEL</h2>
+      <div id="level">1</div>
+
+      <h2>LINES</h2>
+      <div id="lines">0</div>
+    </div>
+
+    <div class="board-wrap">
+      <canvas id="board"></canvas>
+
+      <!-- toast arcade -->
+      <div id="toast" class="toast hidden"></div>
+
+      <!-- OVERLAY -->
+      <div id="overlay" class="overlay hidden" aria-hidden="true">
+        <div class="overlay-box">
+          <div id="overlayTitle" class="overlay-title">PAUSED</div>
+          <div id="overlayHint" class="overlay-hint">Press P to resume</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <h2>NEXT</h2>
+      <canvas id="next" width="120" height="360"></canvas>
+
+      <div class="controls">
+        <label class="lbl">MODE</label>
+        <select id="mode">
+          <option value="marathon" selected>Marathon</option>
+          <option value="sprint">Sprint (40 lines)</option>
+          <option value="ultra">Ultra (120s)</option>
+        </select>
+
+        <label class="lbl">AUDIO</label>
+        <div class="row">
+          <button id="btnAudio">Audio: ON</button>
+          <button id="btnTheme">Theme: T</button>
+        </div>
+
+        <div class="hotkeys">
+          <div><b>P</b> Pause</div>
+          <div><b>R</b> Restart</div>
+          <div><b>T</b> Theme</div>
+          <div><b>C</b> Hold</div>
+          <div><b>Space</b> Hard drop</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
